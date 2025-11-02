@@ -1,0 +1,36 @@
+add_executable(fluffy)
+
+target_sources(fluffy
+    PUBLIC
+    src/main.cpp
+    src/lexer/lexer.cpp
+    src/parser/parser.cpp
+    src/parser/parse_error.cpp
+    src/types/expression/assign.cpp
+    src/types/expression/binary.cpp
+    src/types/expression/call.cpp
+    src/types/expression/expr.hpp
+    src/types/expression/grouping.cpp
+    src/types/expression/literal.cpp
+    src/types/expression/logical.cpp
+    src/types/expression/member.cpp
+    src/types/expression/unary.cpp
+    src/types/expression/variable.cpp
+    src/types/expression/visitor.hpp
+    src/types/statement/block.cpp
+    src/types/statement/break.cpp
+    src/types/statement/class.cpp
+    src/types/statement/expression.cpp
+    src/types/statement/function.cpp
+    src/types/statement/if.cpp
+    src/types/statement/let.cpp
+    src/types/statement/loop.cpp
+    src/types/statement/return.cpp
+    src/types/statement/stmt.hpp
+    src/types/statement/visitor.hpp
+)
+
+target_include_directories(fluffy
+    PRIVATE
+    src/
+)
